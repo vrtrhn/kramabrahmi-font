@@ -1,0 +1,2 @@
+# Canonical format: Name <email> [role] <website>
+Vatsal Tanna <https://vatsaltanna.com/kramabrahmi>

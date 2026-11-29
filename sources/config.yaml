@@ -1,0 +1,10 @@
+sources:
+  - KramaBrahmi-Light.ufo
+  - KramaBrahmi-Regular.ufo
+  - KramaBrahmi-Bold.ufo
+familyName: Krama Brahmi
+buildOTF: true
+buildTTF: true
+buildWebfont: true
+cleanUp: true
+autohintTTF: false

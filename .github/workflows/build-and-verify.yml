@@ -1,0 +1,71 @@
+name: Build UFOs and Verify Shaping
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build-from-ufo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install gftools and HarfBuzz
+        run: python -m pip install gftools uharfbuzz fonttools
+      - name: Save shipped TTFs and build from UFOs via gftools builder
+        run: |
+          mkdir -p /tmp/shipped_ttf
+          cp fonts/ttf/KramaBrahmi-*.ttf /tmp/shipped_ttf/
+          gftools builder sources/config.yaml
+          ls -la fonts/ttf/
+      - name: Verify 116/116 Brahmi cmap and HarfBuzz shaping parity against shipped TTFs
+        run: |
+          python - <<'PY'
+          import os
+          import uharfbuzz as hb
+          from fontTools.ttLib import TTFont
+
+          ASSIGNED = list(range(0x11000, 0x1104E)) + list(range(0x11052, 0x11076)) + [0x1107E, 0x1107F]
+          REQUIRED_BMP = [0x0020, 0x00A0, 0x200C, 0x200D, 0x25CC]
+          TORTURE = [
+              ("brahmi", "\U00011029\U00011046\U0001102D\U00011038\U00011033\U00011046\U0001102B\U0001103B"),
+              ("dharmam cara", "\U00011025\U0001102D\U00011046\U0001102B\U00011001 \U00011018\U0001102D"),
+              ("kartsnya", "\U00011013\U00011038\U0001102D\U00011046\U00011022\U00011046\U00011032\U00011046\U00011026\U00011046\U0001102C"),
+              ("vatsal", "\U0001102F\U00011022\U00011046\U00011032\U0001102E\U00011046"),
+              ("vatsala", "\U0001102F\U00011022\U00011046\U00011032\U0001102E"),
+              ("maam kiim", "\U0001102B\U00011038\U00011000 \U00011013\U0001103B\U00011000"),
+              ("tamil vetri vel", "\U00011022\U0001102B\U0001103A\U00011035\U00011070 \U0001102F\U00011073\U00011036\U00011070\U00011036\U0001103A \U0001102F\U00011042\U00011075\U00011070"),
+              ("bengaluru", "\U00011029\U00011073\U00011001\U00011015\U00011034\U0001103D\U0001102D\U0001103C"),
+              ("keralam", "\U00011013\U00011042\U0001102D\U00011034\U00011001"),
+              ("4000", "\U00011065\U0001107F\U00011055"),
+              ("ksmyuum", "\U00011013\U00011046\U00011031\U00011046\U0001102B\U00011046\U0001102C\U0001103D\U00011001"),
+          ]
+
+          def shape(path, s):
+              font = hb.Font(hb.Face(hb.Blob.from_file_path(path)))
+              buf = hb.Buffer()
+              buf.add_str(s)
+              buf.guess_segment_properties()
+              hb.shape(font, buf)
+              return [
+                  (font.glyph_to_string(i.codepoint), p.x_offset, p.y_offset, p.x_advance)
+                  for i, p in zip(buf.glyph_infos, buf.glyph_positions)
+              ]
+
+          for st in ("Light", "Regular", "Bold"):
+              built = os.path.join("fonts", "ttf", f"KramaBrahmi-{st}.ttf")
+              shipped = os.path.join("/tmp/shipped_ttf", f"KramaBrahmi-{st}.ttf")
+              assert os.path.exists(built), f"missing {built}"
+              cmap = TTFont(built).getBestCmap()
+              missing = [f"U+{cp:05X}" for cp in ASSIGNED + REQUIRED_BMP if cp not in cmap]
+              assert not missing, f"{st} missing codepoints: {missing}"
+              for label, txt in TORTURE:
+                  g_built = shape(built, txt)
+                  g_ship = shape(shipped, txt)
+                  names = [x[0] for x in g_built]
+                  assert ".notdef" not in names and "dottedcircle" not in names, f"{st} {label}: {names}"
+                  assert g_built == g_ship, f"{st} {label} mismatch:\n  built={g_built}\n  ship={g_ship}"
+              print(f"{st}: 116/116 cmap + 11/11 torture strings parity OK")
+          PY

@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="sign_ai.au" format="2">
+  <advance width="0"/>
+  <outline>
+    <contour>
+      <point x="0" y="22" type="curve" smooth="yes"/>
+      <point x="-155" y="22" type="line" smooth="yes"/>
+      <point x="-158" y="22"/>
+      <point x="-161" y="21"/>
+      <point x="-163" y="20" type="curve"/>
+      <point x="-166" y="19"/>
+      <point x="-168" y="18"/>
+      <point x="-171" y="16" type="curve"/>
+      <point x="-173" y="13"/>
+      <point x="-174" y="11"/>
+      <point x="-175" y="8" type="curve"/>
+      <point x="-176" y="6"/>
+      <point x="-177" y="3"/>
+      <point x="-177" y="0" type="curve" smooth="yes"/>
+      <point x="-177" y="-3"/>
+      <point x="-176" y="-6"/>
+      <point x="-175" y="-8" type="curve"/>
+      <point x="-174" y="-11"/>
+      <point x="-173" y="-13"/>
+      <point x="-171" y="-16" type="curve"/>
+      <point x="-168" y="-18"/>
+      <point x="-166" y="-19"/>
+      <point x="-163" y="-20" type="curve"/>
+      <point x="-161" y="-21"/>
+      <point x="-158" y="-22"/>
+      <point x="-155" y="-22" type="curve" smooth="yes"/>
+      <point x="0" y="-22" type="line" smooth="yes"/>
+      <point x="3" y="-22"/>
+      <point x="6" y="-21"/>
+      <point x="8" y="-20" type="curve"/>
+      <point x="11" y="-19"/>
+      <point x="13" y="-18"/>
+      <point x="16" y="-16" type="curve"/>
+      <point x="18" y="-13"/>
+      <point x="19" y="-11"/>
+      <point x="20" y="-8" type="curve"/>
+      <point x="21" y="-6"/>
+      <point x="22" y="-3"/>
+      <point x="22" y="0" type="curve" smooth="yes"/>
+      <point x="22" y="3"/>
+      <point x="21" y="6"/>
+      <point x="20" y="8" type="curve"/>
+      <point x="19" y="11"/>
+      <point x="18" y="13"/>
+      <point x="16" y="16" type="curve"/>
+      <point x="13" y="18"/>
+      <point x="11" y="19"/>
+      <point x="8" y="20" type="curve"/>
+      <point x="6" y="21"/>
+      <point x="3" y="22"/>
+    </contour>
+    <contour>
+      <point x="0" y="-68" type="curve" smooth="yes"/>
+      <point x="-155" y="-68" type="line" smooth="yes"/>
+      <point x="-158" y="-68"/>
+      <point x="-161" y="-69"/>
+      <point x="-163" y="-70" type="curve"/>
+      <point x="-166" y="-71"/>
+      <point x="-168" y="-72"/>
+      <point x="-171" y="-74" type="curve"/>
+      <point x="-173" y="-77"/>
+      <point x="-174" y="-79"/>
+      <point x="-175" y="-82" type="curve"/>
+      <point x="-176" y="-84"/>
+      <point x="-177" y="-87"/>
+      <point x="-177" y="-90" type="curve" smooth="yes"/>
+      <point x="-177" y="-93"/>
+      <point x="-176" y="-96"/>
+      <point x="-175" y="-98" type="curve"/>
+      <point x="-174" y="-101"/>
+      <point x="-173" y="-103"/>
+      <point x="-171" y="-106" type="curve"/>
+      <point x="-168" y="-108"/>
+      <point x="-166" y="-109"/>
+      <point x="-163" y="-110" type="curve"/>
+      <point x="-161" y="-111"/>
+      <point x="-158" y="-112"/>
+      <point x="-155" y="-112" type="curve" smooth="yes"/>
+      <point x="0" y="-112" type="line" smooth="yes"/>
+      <point x="3" y="-112"/>
+      <point x="6" y="-111"/>
+      <point x="8" y="-110" type="curve"/>
+      <point x="11" y="-109"/>
+      <point x="13" y="-108"/>
+      <point x="16" y="-106" type="curve"/>
+      <point x="18" y="-103"/>
+      <point x="19" y="-101"/>
+      <point x="20" y="-98" type="curve"/>
+      <point x="21" y="-96"/>
+      <point x="22" y="-93"/>
+      <point x="22" y="-90" type="curve" smooth="yes"/>
+      <point x="22" y="-87"/>
+      <point x="21" y="-84"/>
+      <point x="20" y="-82" type="curve"/>
+      <point x="19" y="-79"/>
+      <point x="18" y="-77"/>
+      <point x="16" y="-74" type="curve"/>
+      <point x="13" y="-72"/>
+      <point x="11" y="-71"/>
+      <point x="8" y="-70" type="curve"/>
+      <point x="6" y="-69"/>
+      <point x="3" y="-68"/>
+    </contour>
+  </outline>
+</glyph>

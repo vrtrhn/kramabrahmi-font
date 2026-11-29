@@ -1,0 +1,86 @@
+FONTLOG for Krama Brahmi
+
+This file records the versions of the Krama Brahmi font and the sources its
+letter forms rest on. It is distributed with the font under the SIL Open
+Font License 1.1.
+
+
+Basic font information
+
+Krama Brahmi is an open font in the Unicode Brahmi block (all 116 assigned
+code points, including Bhattiprolu ā U+11039, visible word-final virāma
+U+11046, minimizing virāma U+1107E, stylistic set ss02 and U+1107F number
+joiner ligatures). Each letter has the form of its oldest known example
+across Mauryan Prakrit, Tamil-Brahmi and early Indian inscriptions and
+manuscripts. The letters are drawn from points, arcs and straight lines of
+one width and their proportions are measured on tracings of the inscriptions.
+The font has three weights (Light, Regular, Bold) with TrueType (.ttf)
+outlines and UFO v3 sources at 1000 units per em, 275 glyphs in all.
+
+A form found only after the Mauryas carries the date of its oldest example. A
+form with no early example is rebuilt by the script's own rules and labelled
+reconstructed.
+
+
+ChangeLog
+
+2026-11-29 Krama Brahmi version 1 (updated)
+- Completed 116 of the 116 assigned Unicode Brahmi code points (108 Pan-Indian
+  signs plus 9 Old Tamil signs) by adding
+  Bhattiprolu ā (U+11039).
+- Word-final bare consonants render small and lowered without a mark by default
+  on both U+11046 and U+1107E (Nasik No. 10 practice, ensuring compatibility
+  before ICU adopts U+1107E); stylistic set ss02 restores the later 226 CE
+  visible virāma stroke on U+11046 while leaving U+1107E minimized.
+- Added 25 U+1107F multiplicative number-joiner ligatures (200-900, 2000-9000,
+  10000-90000) matching Bühler Tafel IX and L2/11-357R.
+- Added native TrueType (.ttf) builds in Light, Regular, and Bold weights
+  with UFO v3 sources and OpenType features.fea.
+
+2026-11-15 Krama Brahmi version 1
+- The first public version, with vertical consonant clusters, place-value
+  digits, and documented primary sources.
+- Licensed under the SIL Open Font License 1.1.
+
+
+Acknowledgements
+
+Designer: Vatsal Tanna.
+
+Letter forms and their dates rest on these primary and scholarly sources:
+
+- C. S. Upasak, The History and Palaeography of Mauryan Brahmi Script (1960).
+- G. Bühler, Indian Paleography (1904; Indische Palaeographie, 1896).
+- G. H. Ojha, Bharatiya Prachin Lipimala (1918).
+- Indoskript 3.0 (Universities of Würzburg and Lausanne): tracings of
+  dated letters, used for measurement only.
+- E. Hultzsch, Corpus Inscriptionum Indicarum 1
+  (1925), and J. Burgess's impressions of the Kalsi rock edicts in
+  Epigraphia Indica 2.
+- I. Mahadevan, Early Tamil Epigraphy (2003), and the photographic survey
+  of the Tamil-Brahmi caves by the Central Institute of Classical Tamil.
+- H. Lüders, Mathurā Inscriptions, ed. K. L. Janert (1961), and the Andhau
+  stones in Epigraphia Indica 16.
+- G. Fussman (1993) and B. N. Mukherjee (1992) on the Maghera inscription;
+  Thakurel (1991) for the museum's photograph of it.
+- R. Salomon on the Sugh writing board, with A. Glass's tracing; B. Ch.
+  Chhabra (1970).
+- D. Balogh, Inscriptions of the Aulikaras and Their Associates (2019), and
+  the Siddham inscription database.
+- J. F. Fleet, Corpus Inscriptionum Indicarum 3 (1888); K. V. Ramesh and
+  S. P. Tewari on the Bagh plates (1990).
+- The Hōryū-ji palm leaf (Tokyo National Museum N-8) and the Cambridge
+  Pārameśvaratantra (MS Add. 1049, 828 CE).
+- The Deopara stone (Epigraphia Indica 1) and the Nalanda plate of Devapāla
+  (Epigraphia Indica 17).
+- The Unicode Brahmi proposals (L2/02-397, L2/03-249R, L2/07-342,
+  L2/11-357R, L2/19-402, L2/22-219) and their figures.
+- J. Burgess, Bhattiprolu inscriptions in Epigraphia Indica 2 (1894);
+  J. Burgess and G. Bühler, Nanaghat inscriptions in ASWI 5 (1883).
+- D. R. Bhandarkar, Mahasthan inscription in Epigraphia Indica 21;
+  K. P. Jayaswal, Sohgaura plaque in Epigraphia Indica 22.
+- A. Cunningham, The Stūpa of Bharhut (1879), and S. Gokhale, The Sohgaura
+  copper plate inscription in JAIH 2 (1968-69).
+
+None of the images in these sources are reproduced in the font or in this
+release.
