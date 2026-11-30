@@ -5,9 +5,9 @@
 	<key>ascender</key>
 	<integer>950</integer>
 	<key>capHeight</key>
-	<integer>600</integer>
+	<integer>660</integer>
 	<key>copyright</key>
-	<string>Copyright 2026 Vatsal Tanna</string>
+	<string>Copyright 2026 The Krama Brahmi Project Authors (https://github.com/vrtrhn/kramabrahmi-font)</string>
 	<key>descender</key>
 	<integer>-900</integer>
 	<key>familyName</key>
@@ -45,6 +45,8 @@
 	<key>openTypeOS2CodePageRanges</key>
 	<array>
 		<integer>0</integer>
+		<integer>1</integer>
+		<integer>4</integer>
 	</array>
 	<key>openTypeOS2Selection</key>
 	<array>
@@ -60,6 +62,18 @@
 	<integer>0</integer>
 	<key>openTypeOS2UnicodeRanges</key>
 	<array>
+		<integer>0</integer>
+		<integer>1</integer>
+		<integer>2</integer>
+		<integer>3</integer>
+		<integer>5</integer>
+		<integer>6</integer>
+		<integer>29</integer>
+		<integer>31</integer>
+		<integer>33</integer>
+		<integer>35</integer>
+		<integer>38</integer>
+		<integer>45</integer>
 		<integer>57</integer>
 	</array>
 	<key>openTypeOS2VendorID</key>
@@ -93,6 +107,6 @@
 	<key>versionMinor</key>
 	<integer>0</integer>
 	<key>xHeight</key>
-	<integer>600</integer>
+	<integer>480</integer>
 </dict>
 </plist>

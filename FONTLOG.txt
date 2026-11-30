@@ -14,8 +14,10 @@ joiner ligatures). Each letter has the form of its oldest known example
 across Mauryan Prakrit, Tamil-Brahmi and early Indian inscriptions and
 manuscripts. The letters are drawn from points, arcs and straight lines of
 one width and their proportions are measured on tracings of the inscriptions.
-The font has three weights (Light, Regular, Bold) with TrueType (.ttf)
-outlines and UFO v3 sources at 1000 units per em, 275 glyphs in all.
+The font has three weights (Light, Regular, Bold) with CFF (.otf) and TrueType
+(.ttf) outlines at 1000 units per em, 610 glyphs in all (275 Brahmi and
+control glyphs plus a 335-glyph companion GF Latin Core and tabular numeral
+set, plus a --strict-virama UTC conformance build).
 
 A form found only after the Mauryas carries the date of its oldest example. A
 form with no early example is rebuilt by the script's own rules and labelled
@@ -26,7 +28,7 @@ ChangeLog
 
 2026-11-29 Krama Brahmi version 1 (updated)
 - Completed 116 of the 116 assigned Unicode Brahmi code points (108 Pan-Indian
-  signs plus 9 Old Tamil signs) by adding
+  signs plus 9 Old Tamil signs, 117 documented entries on the site) by adding
   Bhattiprolu ā (U+11039).
 - Word-final bare consonants render small and lowered without a mark by default
   on both U+11046 and U+1107E (Nasik No. 10 practice, ensuring compatibility
@@ -34,12 +36,12 @@ ChangeLog
   visible virāma stroke on U+11046 while leaving U+1107E minimized.
 - Added 25 U+1107F multiplicative number-joiner ligatures (200-900, 2000-9000,
   10000-90000) matching Bühler Tafel IX and L2/11-357R.
-- Added native TrueType (.ttf) builds in Light, Regular, and Bold weights
-  with UFO v3 sources and OpenType features.fea.
+- Added native TrueType (.ttf) output alongside OpenType CFF (.otf) and WOFF2,
+  Light/Regular/Bold weights, UFO source export, and --strict-virama mode.
 
 2026-11-15 Krama Brahmi version 1
 - The first public version, with vertical consonant clusters, place-value
-  digits, and documented primary sources.
+  digits, and documented primary sources and Evidence scores on the website.
 - Licensed under the SIL Open Font License 1.1.
 
 
@@ -47,7 +49,8 @@ Acknowledgements
 
 Designer: Vatsal Tanna.
 
-Letter forms and their dates rest on these primary and scholarly sources:
+Letter forms and their dates rest on these sources, among others listed for
+each sign in letters.html:
 
 - C. S. Upasak, The History and Palaeography of Mauryan Brahmi Script (1960).
 - G. Bühler, Indian Paleography (1904; Indische Palaeographie, 1896).

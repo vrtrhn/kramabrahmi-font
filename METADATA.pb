@@ -10,7 +10,7 @@ fonts {
   filename: "KramaBrahmi-Light.ttf"
   post_script_name: "KramaBrahmi-Light"
   full_name: "Krama Brahmi Light"
-  copyright: "Copyright 2026 Vatsal Tanna"
+  copyright: "Copyright 2026 The Krama Brahmi Project Authors (https://github.com/vrtrhn/kramabrahmi-font)"
 }
 fonts {
   name: "Krama Brahmi"
@@ -19,7 +19,7 @@ fonts {
   filename: "KramaBrahmi-Regular.ttf"
   post_script_name: "KramaBrahmi-Regular"
   full_name: "Krama Brahmi Regular"
-  copyright: "Copyright 2026 Vatsal Tanna"
+  copyright: "Copyright 2026 The Krama Brahmi Project Authors (https://github.com/vrtrhn/kramabrahmi-font)"
 }
 fonts {
   name: "Krama Brahmi"
@@ -28,9 +28,11 @@ fonts {
   filename: "KramaBrahmi-Bold.ttf"
   post_script_name: "KramaBrahmi-Bold"
   full_name: "Krama Brahmi Bold"
-  copyright: "Copyright 2026 Vatsal Tanna"
+  copyright: "Copyright 2026 The Krama Brahmi Project Authors (https://github.com/vrtrhn/kramabrahmi-font)"
 }
 subsets: "brahmi"
+subsets: "latin"
+subsets: "latin-ext"
 subsets: "menu"
 primary_script: "Brah"
 source {
