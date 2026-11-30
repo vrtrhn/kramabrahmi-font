@@ -37,6 +37,6 @@ subsets: "menu"
 primary_script: "Brah"
 source {
   repository_url: "https://github.com/vrtrhn/kramabrahmi-font"
-  commit: "1ccdd2d3180b996e50bf4ea0c8cb0ee40ee9acc9"
+  commit: "6301d8a42a56bd78ddb022481dafed79d1bef57f"
   config_yaml: "sources/config.yaml"
 }
