@@ -31,26 +31,7 @@
       <point x="513" y="-11"/>
       <point x="514" y="-6"/>
       <point x="514" y="0" type="curve" smooth="yes"/>
-      <point x="514" y="248" type="line"/>
-      <point x="578" y="248" type="line"/>
-      <point x="575" y="245"/>
-      <point x="573" y="241"/>
-      <point x="571" y="237" type="curve"/>
-      <point x="569" y="231"/>
-      <point x="568" y="226"/>
-      <point x="568" y="221" type="curve" smooth="yes"/>
-      <point x="568" y="215"/>
-      <point x="569" y="210"/>
-      <point x="571" y="204" type="curve"/>
-      <point x="573" y="199"/>
-      <point x="576" y="195"/>
-      <point x="580" y="191" type="curve" smooth="yes"/>
-      <point x="584" y="187"/>
-      <point x="589" y="184"/>
-      <point x="594" y="182" type="curve" smooth="yes"/>
-      <point x="599" y="180"/>
-      <point x="604" y="179"/>
-      <point x="610" y="179" type="curve" smooth="yes"/>
+      <point x="514" y="179" type="line"/>
       <point x="680" y="179" type="line"/>
       <point x="680" y="103" type="line" smooth="yes"/>
       <point x="680" y="97"/>
@@ -158,26 +139,7 @@
       <point x="628" y="359" type="curve"/>
       <point x="680" y="325" type="line"/>
       <point x="680" y="263" type="line"/>
-      <point x="610" y="263" type="line"/>
-      <point x="613" y="266"/>
-      <point x="615" y="270"/>
-      <point x="617" y="274" type="curve"/>
-      <point x="619" y="279"/>
-      <point x="620" y="284"/>
-      <point x="620" y="290" type="curve" smooth="yes"/>
-      <point x="620" y="296"/>
-      <point x="619" y="301"/>
-      <point x="617" y="306" type="curve" smooth="yes"/>
-      <point x="615" y="311"/>
-      <point x="612" y="316"/>
-      <point x="608" y="320" type="curve" smooth="yes"/>
-      <point x="604" y="324"/>
-      <point x="599" y="327"/>
-      <point x="594" y="329" type="curve" smooth="yes"/>
-      <point x="589" y="331"/>
-      <point x="583" y="332"/>
-      <point x="578" y="332" type="curve" smooth="yes"/>
-      <point x="514" y="332" type="line"/>
+      <point x="514" y="263" type="line"/>
       <point x="514" y="560" type="line" smooth="yes"/>
       <point x="514" y="566"/>
       <point x="513" y="571"/>

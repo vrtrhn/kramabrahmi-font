@@ -26,6 +26,15 @@ reconstructed.
 
 ChangeLog
 
+2026-12-05 Krama Brahmi version 1 (revision)
+- Connected all 25 U+1107F multiplicative numeral ligature tie bars directly to
+  each multiplier's leftmost centreline across Light, Regular, and Bold.
+- Elevated repha above anchors for word-final C.r + virāma, added latn_top and
+  latn_bottom anchors across all 52 ASCII bases in GF_Latin_Core, cleaned
+  remaining TrueType duplicate consecutive points, and separated KramaBrahmi-Strict
+  name records from KramaBrahmi-Regular.
+- Added openTypeNameDescription to UFO v3 fontinfo exports.
+
 2026-11-29 Krama Brahmi version 1 (updated)
 - Completed 116 of the 116 assigned Unicode Brahmi code points (108 Pan-Indian
   signs plus 9 Old Tamil signs, 117 documented entries on the site) by adding

@@ -34,6 +34,8 @@
 	<integer>-900</integer>
 	<key>openTypeHheaLineGap</key>
 	<integer>0</integer>
+	<key>openTypeNameDescription</key>
+	<string>Monoline historical Brahmi (all 116 assigned code points from dated inscriptions) with a companion GF Latin Core set in Light, Regular and Bold.</string>
 	<key>openTypeNameDesigner</key>
 	<string>Vatsal Tanna</string>
 	<key>openTypeNameLicense</key>
