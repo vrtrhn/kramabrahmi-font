@@ -8,7 +8,7 @@
       <point x="460" y="329"/>
       <point x="467" y="333"/>
       <point x="473" y="340" type="curve"/>
-      <point x="488" y="354"/>
+      <point x="487" y="354"/>
       <point x="495" y="371"/>
       <point x="495" y="392" type="curve" smooth="yes"/>
       <point x="495" y="412"/>
@@ -32,7 +32,7 @@
       <point x="441" y="485"/>
       <point x="459" y="492"/>
       <point x="473" y="506" type="curve" smooth="yes"/>
-      <point x="488" y="521"/>
+      <point x="487" y="521"/>
       <point x="495" y="538"/>
       <point x="495" y="558" type="curve" smooth="yes"/>
       <point x="495" y="579"/>
@@ -73,8 +73,8 @@
       <point x="431" y="558" type="curve" smooth="yes"/>
       <point x="431" y="556"/>
       <point x="430" y="553"/>
-      <point x="428" y="551" type="curve"/>
-      <point x="426" y="550"/>
+      <point x="428" y="551" type="curve" smooth="yes"/>
+      <point x="426" y="549"/>
       <point x="424" y="549"/>
       <point x="421" y="549" type="curve" smooth="yes"/>
       <point x="401" y="549"/>
@@ -91,8 +91,8 @@
       <point x="421" y="401" type="curve" smooth="yes"/>
       <point x="424" y="401"/>
       <point x="426" y="400"/>
-      <point x="428" y="398" type="curve"/>
-      <point x="430" y="397"/>
+      <point x="428" y="398" type="curve" smooth="yes"/>
+      <point x="430" y="396"/>
       <point x="431" y="394"/>
       <point x="431" y="392" type="curve" smooth="yes"/>
       <point x="431" y="389"/>
@@ -167,7 +167,7 @@
       <point x="502" y="197"/>
       <point x="499" y="209"/>
       <point x="494" y="221" type="curve" smooth="yes"/>
-      <point x="488" y="236"/>
+      <point x="488" y="235"/>
       <point x="479" y="248"/>
       <point x="468" y="259" type="curve" smooth="yes"/>
       <point x="461" y="266"/>
@@ -208,13 +208,13 @@
       <point x="363" y="293"/>
       <point x="350" y="290"/>
       <point x="338" y="285" type="curve" smooth="yes"/>
-      <point x="323" y="279"/>
+      <point x="324" y="279"/>
       <point x="311" y="270"/>
       <point x="300" y="259" type="curve" smooth="yes"/>
       <point x="289" y="248"/>
       <point x="280" y="236"/>
       <point x="274" y="221" type="curve" smooth="yes"/>
-      <point x="268" y="207"/>
+      <point x="268" y="206"/>
       <point x="265" y="191"/>
       <point x="265" y="175" type="curve" smooth="yes"/>
       <point x="265" y="171"/>

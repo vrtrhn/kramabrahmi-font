@@ -1,6 +1,6 @@
 # Krama Brahmi
 
-Krama Brahmi is an open-source historical Brahmi typeface covering all 116 assigned code points of the Unicode Brahmi block (`U+11000` to `U+1107F`) plus the complete GF Latin Core companion glyph set (`319` code points, `610` glyphs in total) in Light (`300`), Regular (`400`), and Bold (`700`) monoline weights.
+Krama Brahmi is an open-source historical Brahmi typeface covering all 116 assigned code points of the Unicode Brahmi block (`U+11000` to `U+1107F`) plus the complete GF Latin Core companion glyph set and Indian Rupee Sign (`320` code points, `611` glyphs in total) in Light (`300`), Regular (`400`), and Bold (`700`) monoline weights.
 
 Each Brahmi letter form is reconstructed geometrically from dated stone inscriptions and early manuscripts across Mauryan Prakrit edicts, early Tamil-Brahmi caves, and dated post-Mauryan records, with full vertical conjunct stacking, contextual vowel attachment, minimized word-final virama (`U+11046` and `U+1107E`, plus `ss02` for visible 226 CE `virāma` on `U+11046`), Old Tamil `puḷḷi` (`U+11070`), and `25` multiplicative `U+1107F` number-joiner ligatures.
 

@@ -15,9 +15,9 @@ across Mauryan Prakrit, Tamil-Brahmi and early Indian inscriptions and
 manuscripts. The letters are drawn from points, arcs and straight lines of
 one width and their proportions are measured on tracings of the inscriptions.
 The font has three weights (Light, Regular, Bold) with CFF (.otf) and TrueType
-(.ttf) outlines at 1000 units per em, 610 glyphs in all (275 Brahmi and
-control glyphs plus a 335-glyph companion GF Latin Core and tabular numeral
-set, plus a --strict-virama UTC conformance build).
+(.ttf) outlines at 1000 units per em, 611 glyphs in all (275 Brahmi and
+control glyphs plus a 336-glyph companion GF Latin Core, Indian Rupee Sign
+U+20B9 and tabular numeral set, plus a --strict-virama UTC conformance build).
 
 A form found only after the Mauryas carries the date of its oldest example. A
 form with no early example is rebuilt by the script's own rules and labelled
@@ -25,6 +25,17 @@ reconstructed.
 
 
 ChangeLog
+
+2026-12-17 Krama Brahmi version 1 (Fontspector polish pass)
+- Added Indian Rupee Sign (U+20B9) and redesigned section sign (U+00A7) so its
+  central eye stays open with 2 clean contours across Light, Regular and Bold.
+- Emitted true UFO components and TrueType composite glyphs for 77 non-overlapping
+  precomposed Latin glyphs including Lcaron, dcaron, lcaron and tcaron.
+- Cleaned sub-pixel cubic micro-hairpins and near-colinear TrueType vectors
+  (0 outline overlaps, 0 jaggy segments, 0 colinear vectors across all weights).
+- Added OpenType STAT table (wght and ital axes), OS/2 fsSelection WWS bit,
+  GDEF LigatureCaretByPos entries for all 25 U+1107F numeral ligatures and
+  upstream repository link in googlefonts/article/ARTICLE.en_us.html.
 
 2026-12-05 Krama Brahmi version 1 (revision)
 - Connected all 25 U+1107F multiplicative numeral ligature tie bars directly to

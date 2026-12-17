@@ -13,7 +13,7 @@
       <point x="533" y="231"/>
       <point x="535" y="232"/>
       <point x="538" y="234" type="curve"/>
-      <point x="540" y="237"/>
+      <point x="540" y="236"/>
       <point x="541" y="239"/>
       <point x="542" y="242" type="curve"/>
       <point x="543" y="244"/>
@@ -25,7 +25,7 @@
       <point x="541" y="261"/>
       <point x="540" y="263"/>
       <point x="538" y="266" type="curve"/>
-      <point x="535" y="268"/>
+      <point x="536" y="268"/>
       <point x="533" y="269"/>
       <point x="530" y="270" type="curve"/>
       <point x="528" y="271"/>
@@ -93,7 +93,7 @@
       <point x="111" y="269"/>
       <point x="109" y="268"/>
       <point x="106" y="266" type="curve"/>
-      <point x="104" y="263"/>
+      <point x="104" y="264"/>
       <point x="103" y="261"/>
       <point x="102" y="258" type="curve"/>
       <point x="101" y="256"/>
@@ -105,7 +105,7 @@
       <point x="103" y="239"/>
       <point x="104" y="237"/>
       <point x="106" y="234" type="curve"/>
-      <point x="109" y="232"/>
+      <point x="108" y="232"/>
       <point x="111" y="231"/>
       <point x="114" y="230" type="curve"/>
       <point x="116" y="229"/>
@@ -119,7 +119,7 @@
       <point x="303" y="29"/>
       <point x="304" y="27"/>
       <point x="306" y="24" type="curve"/>
-      <point x="309" y="22"/>
+      <point x="308" y="22"/>
       <point x="311" y="21"/>
       <point x="314" y="20" type="curve"/>
       <point x="316" y="19"/>
@@ -131,7 +131,7 @@
       <point x="333" y="21"/>
       <point x="335" y="22"/>
       <point x="338" y="24" type="curve"/>
-      <point x="340" y="27"/>
+      <point x="340" y="26"/>
       <point x="341" y="29"/>
       <point x="342" y="32" type="curve"/>
       <point x="343" y="34"/>

@@ -57,7 +57,7 @@ jobs:
               0x017A, 0x017B, 0x017C, 0x017D, 0x017E, 0x0218, 0x0219, 0x021A, 0x021B, 0x0237, 0x1E80, 0x1E81,
               0x1E82, 0x1E83, 0x1E84, 0x1E85, 0x1E9E, 0x1EF2, 0x1EF3
           ]
-          REQUIRED_EXTRA = [0x200C, 0x200D, 0x2028, 0x2029, 0x25CC]
+          REQUIRED_EXTRA = [0x200C, 0x200D, 0x2028, 0x2029, 0x20B9, 0x25CC]
           TORTURE = [
               ("brahmi", "\U00011029\U00011046\U0001102D\U00011038\U00011033\U00011046\U0001102B\U0001103B"),
               ("dharmam cara", "\U00011025\U0001102D\U00011046\U0001102B\U00011001 \U00011018\U0001102D"),
@@ -98,7 +98,7 @@ jobs:
               shipped = os.path.join("/tmp/shipped_ttf", f"KramaBrahmi-{st}.ttf")
               assert os.path.exists(built), f"missing {built}"
               tt = TTFont(built)
-              assert len(tt.getGlyphOrder()) == 610, len(tt.getGlyphOrder())
+              assert len(tt.getGlyphOrder()) == 611, len(tt.getGlyphOrder())
               cmap = tt.getBestCmap()
               missing = [f"U+{cp:04X}" for cp in expected_cps if cp not in cmap]
               assert not missing, f"{st} missing codepoints: {missing}"
@@ -111,5 +111,5 @@ jobs:
                   names = [x[0] for x in g_built]
                   assert ".notdef" not in names and "dottedcircle" not in names, f"{st} {label}: {names}"
                   assert g_built == g_ship, f"{st} {label} mismatch:\n  built={g_built}\n  ship={g_ship}"
-              print(f"{st}: 610 glyphs, {len(cmap)} cmap entries (116/116 Brahmi + 319/319 GF Latin Core), {len(TORTURE)}/{len(TORTURE)} parity OK")
+              print(f"{st}: 611 glyphs, {len(cmap)} cmap entries (116/116 Brahmi + 319/319 GF Latin Core + Rupee), {len(TORTURE)}/{len(TORTURE)} parity OK")
           PY
